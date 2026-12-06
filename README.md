@@ -52,6 +52,7 @@ Services that accept cryptocurrency as the primary or only payment method. Best 
 | [Anyscale Endpoints](https://anyscale.com) | Open-source | Pay-per-token | Self-hosted upgrade path |
 | [Together AI](https://together.ai) | Open-source | Pay-per-token | High-throughput inference |
 | [Replicate](https://replicate.com) | Multi-modal + LLMs | Pay-per-second | Image / video focus, custom models |
+| [Giky API](https://gikyapi.com/docs/) | Image and video generation | Prepaid USD balance; model-specific rates | Async task API; keyless price and parameter catalog |
 | [Fireworks AI](https://fireworks.ai) | Open + frontier | Pay-per-token | Low-latency inference, function calling |
 | [Groq](https://groq.com) | Llama / Mixtral | Pay-per-token | Hardware-accelerated inference |
 | [Perplexity API](https://docs.perplexity.ai) | Online + Llama | Pay-per-token | Built-in web search |
