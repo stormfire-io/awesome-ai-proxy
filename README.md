@@ -81,6 +81,7 @@ Run your own gateway on your infrastructure. Best for orgs that need full data c
 | [Helicone](https://github.com/Helicone/helicone) | TypeScript | Observability layer, supports any upstream | 3k+ |
 | [LangFuse](https://github.com/langfuse/langfuse) | TypeScript | Tracing + analytics, can sit alongside gateway | 6k+ |
 | [Kong AI Gateway](https://docs.konghq.com/hub/kong-inc/ai-proxy/) | Lua / OpenResty | Enterprise gateway plugin for AI | n/a |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Go (Kratos) + React | MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing | 12 |
 
 ## Free-Tier Aggregator Gateways
 
