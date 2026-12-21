@@ -41,6 +41,7 @@ Services that accept cryptocurrency as the primary or only payment method. Best 
 | **[Stormfire](https://stormfire.io)** | 30+ | 0% | USDT (TRC20/ERC20/BEP20/Polygon) | None | $15 USDT |
 | [OpenRouter](https://openrouter.ai) | 300+ | 5.5% | USDC only | Email | $10 USDC |
 | [MixRoute](https://mixroute.com) | 200+ | varies | USDT + USDC | None | $10 |
+| [WishToApp (码愿)](https://sub2api.wishtoapp.com) | 240+ | varies by group (0.045x–1.265x) | USDT (+Alipay) | None | ¥50 USDT (~$7) / ¥10 Alipay |
 
 > ℹ️ **Stormfire maintains this list.** We've done our best to be accurate and fair. PRs welcome to correct numbers, add competitors, or update offerings.
 
