@@ -127,6 +127,7 @@ Foundational and recent writing on AI API access, gateway design, and crypto pay
 - [Why I Stopped Paying for AI APIs with My Credit Card](https://stormfire.io/blog/why-i-stopped-paying-for-ai-apis-with-my-credit-card) — The Stripe risk model and AI access. *(Stormfire blog)*
 - [OpenRouter Alternative for Crypto Users](https://stormfire.io/blog/openrouter-alternative-crypto) — Side-by-side comparison and migration guide. *(Stormfire blog)*
 - [How to Pay for ChatGPT API with USDT](https://stormfire.io/blog/pay-chatgpt-with-usdt) — Step-by-step guide. *(Stormfire blog)*
+- [Which LLM gateway keeps tool calls usable during failover?](https://36412749-collab.github.io/routara-openai-failover/tool-failover/) — How to check tool arguments before streaming and reconcile retries against charges, with operator-run examples and an offline verifier. *(Routara engineering)*
 - [Awesome Crypto AI](https://github.com/crypto-ai/awesome-crypto-ai) — Tangent list on AI x Crypto. *(Community)*
 
 > If you've written a high-quality, technically substantive article on these topics, open a PR.
